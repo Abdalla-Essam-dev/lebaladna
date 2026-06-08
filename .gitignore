@@ -1,0 +1,75 @@
+# Environment Configuration
+.env
+.env.local
+.env.*.local
+config/config.php.local
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.c9/
+*.iml
+*.iws
+*.ipr
+
+# Operating System
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# PHP
+composer.phar
+vendor/
+.php_cs.cache
+.php-version
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*~
+.~*
+
+# Uploads & Exports (but track directories)
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Database
+*.sql
+!database/schema.sql
+*.db
+*.sqlite
+
+# Node (if using frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build & Distribution
+dist/
+build/
+*.min.js
+*.min.css
+
+# Test Coverage
+coverage/
+.coverage
+
+# OS-specific
+.Spotlight-V100
+.Trashes
+ehthumbs.db
